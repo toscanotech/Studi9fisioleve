@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9e9ed">
+  <meta name="description" content="Studio FisioLeve em Niterói. Conheça Fernanda, Pilates, fisioterapia e cuidados com o bem-estar. Agende pelo WhatsApp.">
+  <title>Studio FisioLeve | Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="bio-shell">
+    <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="bio-content">
+      <header class="profile">
+        <div class="portrait-frame"><img class="portrait" src="../assets/fernanda.webp" alt="Fernanda Nunes, fisioterapeuta do Studio FisioLeve" width="152" height="152"><img class="brand-seal" src="../assets/logo.webp" alt="Logo do Studio FisioLeve" width="62" height="62"></div>
+        <span class="eyebrow">STUDIO FISIOLEVE · NITERÓI, RJ</span>
+        <h1>Cuidar de você<br><em>é o nosso movimento.</em></h1>
+        <p>Pilates, fisioterapia e bem-estar para acompanhar cada fase da sua vida.</p>
+      </header>
+
+      <nav class="link-stack" aria-label="Links do Studio FisioLeve">
+        <a class="bio-link" href="../#fernanda"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20c.4-3.8 2.8-6 6.5-6s6.1 2.2 6.5 6"/></svg></span><span class="link-copy"><strong>Conheça a Fernanda</strong><small>Quem cuida de você no studio</small></span><span class="link-mark" aria-hidden="true"></span></a>
+        <a class="bio-link" href="../#pilates"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 17c2.3-3.3 4.7-5 7-5s4.7 1.7 7 5"/><path d="M12 4v8M7 21l5-4 5 4"/><circle cx="12" cy="3.5" r="1.4"/></svg></span><span class="link-copy"><strong>Pilates com fisioterapeuta</strong><small>Movimento com atenção a você</small></span><span class="link-mark" aria-hidden="true"></span></a>
+        <a class="bio-link" href="../#servicos"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c-1 3.4-2.3 4.8-5 6-2.4 1-4.2 3.1-3.8 5.4.5 3.7 4.1 6.3 8.8 6.3s8.3-2.6 8.8-6.3c.4-2.3-1.4-4.4-3.8-5.4-2.7-1.2-4-2.6-5-6Z"/><path d="M8 14c.8 1.5 2 2.2 4 2.2s3.2-.7 4-2.2"/></svg></span><span class="link-copy"><strong>Nossos cuidados</strong><small>Fisioterapia, massagens e mais</small></span><span class="link-mark" aria-hidden="true"></span></a>
+        <a class="bio-link" href="../#limpeza"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c2.6 3.3 5.7 7.3 5.7 11.1a5.7 5.7 0 0 1-11.4 0C6.3 10.3 9.4 6.3 12 3Z"/><path d="M9.3 15.4c.4 1.1 1.1 1.7 2.2 1.9"/></svg></span><span class="link-copy"><strong>Limpeza de pele</strong><small>Um momento só para você</small></span><span class="link-mark" aria-hidden="true"></span></a>
+        <button class="bio-link bio-link-primary" type="button" id="open-contact"><span class="link-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5zM8 3v4m8-4v4M5 10h14m-9 4h4m-4 3h2"/></svg></span><span class="link-copy"><strong>Agende sua avaliação</strong><small>Fale com a gente pelo WhatsApp</small></span><span class="link-mark" aria-hidden="true"></span></button>
+      </nav>
+      <a class="full-site" href="../">Visite o site completo</a>
+      <footer><span>Saúde · Movimento · Bem-estar</span><a href="https://www.instagram.com/studiofisioleve/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Studio FisioLeve"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="insta-dot" cx="17.5" cy="6.5" r=".8"/></svg></a></footer>
+    </div>
+  </main>
+
+  <div class="modal" id="contact-modal" hidden><div class="modal-backdrop" id="close-backdrop"></div><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="close-contact" type="button" aria-label="Fechar formulário">×</button><span class="eyebrow">VAMOS CONVERSAR?</span><h2 id="modal-title">Seu cuidado <em>começa aqui.</em></h2><p>Preencha os dados e vamos abrir sua mensagem pronta no WhatsApp.</p><form id="contact-form"><label for="client-name">Seu nome <span>*</span></label><input id="client-name" name="name" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required maxlength="80"><label for="client-service">Serviço de interesse <span>*</span></label><select id="client-service" name="service" required><option value="" disabled selected>Escolha um serviço</option><option>Pilates</option><option>Fisioterapia</option><option>Massagem spa</option><option>Liberação miofascial</option><option>Limpeza de pele</option><option>Outro serviço</option></select><label for="client-note">Observação <small>(opcional)</small></label><textarea id="client-note" name="note" rows="3" maxlength="600" placeholder="Quer nos contar um pouco mais?"></textarea><button class="submit" type="submit">Enviar mensagem pelo WhatsApp</button></form><small class="disclaimer">Você será direcionado ao WhatsApp para confirmar o envio.</small></div></div>
+</body>
+</html>
